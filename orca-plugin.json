@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "readable-chat-theme",
+  "name": "Readable Chat Themes",
+  "version": "1.0.0",
+  "description": "14 Orca app themes (generic Light/Dark plus Ayu, GitHub, and VS Code variants) tuned for comfortable Markdown reading in native chat: borderless inline code, lifted bold emphasis, and soft code block surfaces.",
+  "author": {
+    "name": "Linfee",
+    "url": "https://github.com/Linfee"
+  },
+  "repository": "https://github.com/Linfee/orca-readable-chat-themes",
+  "homepage": "https://github.com/Linfee/orca-readable-chat-themes",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "readable-chat-dark",
+        "title": "Readable Chat Dark",
+        "path": "themes/readable-chat-dark.json"
+      },
+      {
+        "id": "readable-chat-light",
+        "title": "Readable Chat Light",
+        "path": "themes/readable-chat-light.json"
+      },
+      {
+        "id": "ayu-dark-readable",
+        "title": "Ayu Dark (Readable Chat)",
+        "path": "themes/ayu-dark-readable.json"
+      },
+      {
+        "id": "ayu-mirage-readable",
+        "title": "Ayu Mirage (Readable Chat)",
+        "path": "themes/ayu-mirage-readable.json"
+      },
+      {
+        "id": "ayu-light-readable",
+        "title": "Ayu Light (Readable Chat)",
+        "path": "themes/ayu-light-readable.json"
+      },
+      {
+        "id": "github-dark-default-readable",
+        "title": "GitHub Dark Default (Readable Chat)",
+        "path": "themes/github-dark-default-readable.json"
+      },
+      {
+        "id": "github-dark-dimmed-readable",
+        "title": "GitHub Dark Dimmed (Readable Chat)",
+        "path": "themes/github-dark-dimmed-readable.json"
+      },
+      {
+        "id": "github-dark-high-contrast-readable",
+        "title": "GitHub Dark High Contrast (Readable Chat)",
+        "path": "themes/github-dark-high-contrast-readable.json"
+      },
+      {
+        "id": "github-light-default-readable",
+        "title": "GitHub Light Default (Readable Chat)",
+        "path": "themes/github-light-default-readable.json"
+      },
+      {
+        "id": "github-light-high-contrast-readable",
+        "title": "GitHub Light High Contrast (Readable Chat)",
+        "path": "themes/github-light-high-contrast-readable.json"
+      },
+      {
+        "id": "vs-code-dark-modern-readable",
+        "title": "VS Code Dark Modern (Readable Chat)",
+        "path": "themes/vs-code-dark-modern-readable.json"
+      },
+      {
+        "id": "vs-code-dark-readable",
+        "title": "VS Code Dark+ (Readable Chat)",
+        "path": "themes/vs-code-dark-readable.json"
+      },
+      {
+        "id": "vs-code-light-modern-readable",
+        "title": "VS Code Light Modern (Readable Chat)",
+        "path": "themes/vs-code-light-modern-readable.json"
+      },
+      {
+        "id": "vs-code-light-readable",
+        "title": "VS Code Light+ (Readable Chat)",
+        "path": "themes/vs-code-light-readable.json"
+      }
+    ]
+  }
+}
