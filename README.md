@@ -17,9 +17,9 @@ Every theme in this pack preserves its original UI palette and syntax `tokenColo
 - Softly tinted `--chat-inline-code`, `--chat-code-block`, `--chat-user-message`, and `--chat-selection`
 - Readable `--text-link` and `--chat-muted-foreground` verified across all surface layers
 
-## Included Themes (14)
+## Included Themes (36)
 
-### Built-in Soft Pair
+### Built-in Soft Pair (2)
 - **Readable Chat Dark** (`dark`) — soft `#1a1b1f` dark canvas with crisp white emphasis
 - **Readable Chat Light** (`light`) — clean paper light canvas with soft gray code pills
 
@@ -40,6 +40,48 @@ Every theme in this pack preserves its original UI palette and syntax `tokenColo
 - **VS Code Dark+ (Readable Chat)** (`dark`)
 - **VS Code Light Modern (Readable Chat)** (`light`)
 - **VS Code Light+ (Readable Chat)** (`light`)
+
+### Catppuccin Variants (4)
+- **Catppuccin Mocha (Readable Chat)** (`dark`)
+- **Catppuccin Macchiato (Readable Chat)** (`dark`)
+- **Catppuccin Frappé (Readable Chat)** (`dark`)
+- **Catppuccin Latte (Readable Chat)** (`light`)
+
+### Tokyo Night Variants (3)
+- **Tokyo Night (Readable Chat)** (`dark`)
+- **Tokyo Night Storm (Readable Chat)** (`dark`)
+- **Tokyo Night Light (Readable Chat)** (`light`)
+
+### One Dark Pro Variants (3)
+- **One Dark Pro (Readable Chat)** (`dark`)
+- **One Dark Pro Flat (Readable Chat)** (`dark`)
+- **One Dark Pro Darker (Readable Chat)** (`dark`)
+
+### Dracula (1)
+- **Dracula (Readable Chat)** (`dark`)
+
+### Nord (1)
+- **Nord (Readable Chat)** (`dark`)
+
+### Gruvbox Variants (2)
+- **Gruvbox Dark (Readable Chat)** (`dark`)
+- **Gruvbox Light (Readable Chat)** (`light`)
+
+### Rosé Pine Variants (3)
+- **Rosé Pine (Readable Chat)** (`dark`)
+- **Rosé Pine Moon (Readable Chat)** (`dark`)
+- **Rosé Pine Dawn (Readable Chat)** (`light`)
+
+### Night Owl Variants (2)
+- **Night Owl (Readable Chat)** (`dark`)
+- **Night Owl Light (Readable Chat)** (`light`)
+
+### Solarized Variants (2)
+- **Solarized Dark (Readable Chat)** (`dark`)
+- **Solarized Light (Readable Chat)** (`light`)
+
+### Classic Monokai (1)
+- **Classic Monokai (Readable Chat)** (`dark`) — original MIT-compatible classic Monokai palette (`#272822` canvas with vivid green, pink, cyan, orange, yellow, and purple syntax colors)
 
 ## Installation
 
@@ -78,4 +120,4 @@ orca plugin validate .
 
 MIT License — see [LICENSE](./LICENSE).
 
-Derived theme palettes and syntax `tokenColors` for the Ayu, GitHub, and VS Code variants are adapted from upstream MIT-licensed themes; see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for full attributions and license texts.
+Derived theme palettes and syntax `tokenColors` are adapted from upstream MIT-licensed open-source themes; see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for full attributions and license texts.

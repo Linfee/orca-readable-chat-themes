@@ -4,8 +4,8 @@
   "execution": "data",
   "id": "readable-chat-theme",
   "name": "Readable Chat Themes",
-  "version": "1.0.0",
-  "description": "14 Orca app themes (generic Light/Dark plus Ayu, GitHub, and VS Code variants) tuned for comfortable Markdown reading in native chat: borderless inline code, lifted bold emphasis, and soft code block surfaces.",
+  "version": "1.1.0",
+  "description": "36 Orca app themes (generic Light/Dark plus Ayu, GitHub, VS Code, Catppuccin, Tokyo Night, One Dark Pro, Dracula, Nord, Gruvbox, Rosé Pine, Night Owl, Solarized, and Classic Monokai variants) tuned for comfortable Markdown reading in native chat: borderless inline code, lifted bold emphasis, and soft code block surfaces.",
   "author": {
     "name": "Linfee",
     "url": "https://github.com/Linfee"
@@ -87,6 +87,116 @@
         "id": "vs-code-light-readable",
         "title": "VS Code Light+ (Readable Chat)",
         "path": "themes/vs-code-light-readable.json"
+      },
+      {
+        "id": "catppuccin-mocha-readable",
+        "title": "Catppuccin Mocha (Readable Chat)",
+        "path": "themes/catppuccin-mocha-readable.json"
+      },
+      {
+        "id": "catppuccin-macchiato-readable",
+        "title": "Catppuccin Macchiato (Readable Chat)",
+        "path": "themes/catppuccin-macchiato-readable.json"
+      },
+      {
+        "id": "catppuccin-frappe-readable",
+        "title": "Catppuccin Frappé (Readable Chat)",
+        "path": "themes/catppuccin-frappe-readable.json"
+      },
+      {
+        "id": "catppuccin-latte-readable",
+        "title": "Catppuccin Latte (Readable Chat)",
+        "path": "themes/catppuccin-latte-readable.json"
+      },
+      {
+        "id": "tokyo-night-readable",
+        "title": "Tokyo Night (Readable Chat)",
+        "path": "themes/tokyo-night-readable.json"
+      },
+      {
+        "id": "tokyo-night-storm-readable",
+        "title": "Tokyo Night Storm (Readable Chat)",
+        "path": "themes/tokyo-night-storm-readable.json"
+      },
+      {
+        "id": "tokyo-night-light-readable",
+        "title": "Tokyo Night Light (Readable Chat)",
+        "path": "themes/tokyo-night-light-readable.json"
+      },
+      {
+        "id": "one-dark-pro-readable",
+        "title": "One Dark Pro (Readable Chat)",
+        "path": "themes/one-dark-pro-readable.json"
+      },
+      {
+        "id": "one-dark-pro-flat-readable",
+        "title": "One Dark Pro Flat (Readable Chat)",
+        "path": "themes/one-dark-pro-flat-readable.json"
+      },
+      {
+        "id": "one-dark-pro-darker-readable",
+        "title": "One Dark Pro Darker (Readable Chat)",
+        "path": "themes/one-dark-pro-darker-readable.json"
+      },
+      {
+        "id": "dracula-readable",
+        "title": "Dracula (Readable Chat)",
+        "path": "themes/dracula-readable.json"
+      },
+      {
+        "id": "nord-readable",
+        "title": "Nord (Readable Chat)",
+        "path": "themes/nord-readable.json"
+      },
+      {
+        "id": "gruvbox-dark-readable",
+        "title": "Gruvbox Dark (Readable Chat)",
+        "path": "themes/gruvbox-dark-readable.json"
+      },
+      {
+        "id": "gruvbox-light-readable",
+        "title": "Gruvbox Light (Readable Chat)",
+        "path": "themes/gruvbox-light-readable.json"
+      },
+      {
+        "id": "rose-pine-readable",
+        "title": "Rosé Pine (Readable Chat)",
+        "path": "themes/rose-pine-readable.json"
+      },
+      {
+        "id": "rose-pine-moon-readable",
+        "title": "Rosé Pine Moon (Readable Chat)",
+        "path": "themes/rose-pine-moon-readable.json"
+      },
+      {
+        "id": "rose-pine-dawn-readable",
+        "title": "Rosé Pine Dawn (Readable Chat)",
+        "path": "themes/rose-pine-dawn-readable.json"
+      },
+      {
+        "id": "night-owl-readable",
+        "title": "Night Owl (Readable Chat)",
+        "path": "themes/night-owl-readable.json"
+      },
+      {
+        "id": "night-owl-light-readable",
+        "title": "Night Owl Light (Readable Chat)",
+        "path": "themes/night-owl-light-readable.json"
+      },
+      {
+        "id": "solarized-dark-readable",
+        "title": "Solarized Dark (Readable Chat)",
+        "path": "themes/solarized-dark-readable.json"
+      },
+      {
+        "id": "solarized-light-readable",
+        "title": "Solarized Light (Readable Chat)",
+        "path": "themes/solarized-light-readable.json"
+      },
+      {
+        "id": "classic-monokai-readable",
+        "title": "Classic Monokai (Readable Chat)",
+        "path": "themes/classic-monokai-readable.json"
       }
     ]
   }
