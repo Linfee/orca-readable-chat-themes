@@ -29,7 +29,7 @@
     "--worktree-sidebar-accent-foreground": "#f3f4f6",
     "--worktree-sidebar-border": "rgba(255, 255, 255, 0.08)",
     "--chat-user-message": "#262933",
-    "--chat-bold-foreground": "#ffffff",
+    "--chat-bold-foreground": "#e2e6ee",
     "--chat-muted-foreground": "#9299a8",
     "--chat-inline-code": "#2b2f3b",
     "--chat-inline-code-foreground": "#7dd3fc",

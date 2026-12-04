@@ -30,7 +30,7 @@
     "--worktree-sidebar-foreground": "#7b7f9b",
     "--worktree-sidebar-ring": "#494a58",
     "--chat-user-message": "#24283b",
-    "--chat-bold-foreground": "#f5f8ff",
+    "--chat-bold-foreground": "#d6dff5",
     "--chat-muted-foreground": "#8892b8",
     "--chat-inline-code": "#272c40",
     "--chat-inline-code-foreground": "#7dcfff",

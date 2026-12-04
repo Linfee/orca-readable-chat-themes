@@ -28,7 +28,7 @@
     "--sidebar-ring": "#525063",
     "--worktree-sidebar-ring": "#525063",
     "--chat-user-message": "#2f2c48",
-    "--chat-bold-foreground": "#ffffff",
+    "--chat-bold-foreground": "#e6e3f4",
     "--chat-muted-foreground": "#a09cbc",
     "--chat-inline-code": "#363352",
     "--chat-inline-code-foreground": "#a3d6df",

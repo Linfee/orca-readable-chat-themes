@@ -27,7 +27,7 @@
     "--sidebar-border": "#44475a",
     "--sidebar-ring": "#bd93f9",
     "--chat-user-message": "#343746",
-    "--chat-bold-foreground": "#ffffff",
+    "--chat-bold-foreground": "#e5e7f0",
     "--chat-muted-foreground": "#9fa7c7",
     "--chat-inline-code": "#3b3f52",
     "--chat-inline-code-foreground": "#8be9fd",

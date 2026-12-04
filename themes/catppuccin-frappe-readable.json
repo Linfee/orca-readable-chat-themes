@@ -40,7 +40,7 @@
     "--worktree-sidebar-border": "#232634",
     "--worktree-sidebar-ring": "#babbf1",
     "--chat-user-message": "#3b4056",
-    "--chat-bold-foreground": "#ffffff",
+    "--chat-bold-foreground": "#dce3f4",
     "--chat-muted-foreground": "#a7afce",
     "--chat-inline-code": "#414559",
     "--chat-inline-code-foreground": "#99d1db",

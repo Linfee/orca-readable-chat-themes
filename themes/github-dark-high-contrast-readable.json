@@ -23,7 +23,7 @@
     "--ring": "#409eff",
     "--sidebar-foreground": "#f0f3f6",
     "--chat-user-message": "#1d232c",
-    "--chat-bold-foreground": "#ffffff",
+    "--chat-bold-foreground": "#eef3f8",
     "--chat-muted-foreground": "#a1abb8",
     "--chat-inline-code": "#242c38",
     "--chat-inline-code-foreground": "#8ce0ff",

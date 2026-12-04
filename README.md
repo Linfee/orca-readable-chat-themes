@@ -12,7 +12,7 @@ Most third-party Orca app themes omit the `--chat-*` tokens, leaving Orca's nati
 
 Every theme in this pack preserves its original UI palette and syntax `tokenColors`, while establishing a clear **4-tier visual reading hierarchy** verified against Orca's WCAG AA (`>= 4.5:1`) contrast rules:
 
-- **Tier 1 · Bold & section anchors (`--chat-bold-foreground`)**: crisp pure white on dark themes (warm ivory on Gruvbox / Solarized Dark) and deep ink black on light themes so headings and key phrases stand out cleanly without visual noise
+- **Tier 1 · Bold & section anchors (`--chat-bold-foreground`)**: soft theme-tinted off-white on dark themes (glare-free, matching each palette's temperature) and deep ink black on light themes so headings and key phrases stand out cleanly without visual noise
 - **Tier 2 · Calm body prose (`--foreground`)**: softly balanced foreground leaving clear luminance headroom for emphasis
 - **Tier 3 · Accent inline code (`--chat-inline-code` / `--chat-inline-code-foreground`)**: borderless (`--chat-inline-code-border: transparent`) softly tinted pills with theme-native cool cyan/teal (dark) or clean slate-blue (light) code text so model IDs, paths, and symbols separate cleanly from prose
 - **Tier 4 · Recessed metadata (`--chat-muted-foreground`)**: quiet secondary layer for reasoning rows, timestamps, and tool summaries, plus soft `--chat-code-block`, `--chat-user-message`, and `--chat-selection` surfaces

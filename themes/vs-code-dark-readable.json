@@ -9,7 +9,7 @@
     "--foreground": "#babdc2",
     "--popover-foreground": "#cccccc",
     "--chat-user-message": "#2c2d30",
-    "--chat-bold-foreground": "#ffffff",
+    "--chat-bold-foreground": "#e2e5ea",
     "--chat-muted-foreground": "#92969d",
     "--chat-inline-code": "#33353a",
     "--chat-inline-code-foreground": "#7dd3fc",
