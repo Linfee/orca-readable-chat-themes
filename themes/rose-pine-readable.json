@@ -28,7 +28,7 @@
     "--sidebar-ring": "#4c4a58",
     "--worktree-sidebar-ring": "#4c4a58",
     "--chat-user-message": "#242136",
-    "--chat-bold-foreground": "#f8d399",
+    "--chat-bold-foreground": "#ffffff",
     "--chat-muted-foreground": "#928eac",
     "--chat-inline-code": "#2b2840",
     "--chat-inline-code-foreground": "#9ccfd8",
@@ -36,7 +36,7 @@
     "--chat-code-block": "#151320",
     "--chat-selection": "rgba(196, 167, 231, 0.28)",
     "--chat-selection-foreground": "#ffffff",
-    "--text-link": "#c4a7e7"
+    "--text-link": "#9ccfd8"
   },
   "tokenColors": [
     {
