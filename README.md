@@ -10,12 +10,12 @@ Most third-party Orca app themes omit the `--chat-*` tokens, leaving Orca's nati
 - bold text painted in the exact same color as regular body text;
 - dark mode canvas near pure `#0a0a0a` with minimal visual separation for code blocks and user bubbles.
 
-Every theme in this pack preserves its original UI palette and syntax `tokenColors`, while adding contrast-checked (`>= 4.5:1` WCAG AA) chat tokens:
+Every theme in this pack preserves its original UI palette and syntax `tokenColors`, while establishing a clear **4-tier visual reading hierarchy** verified against Orca's WCAG AA (`>= 4.5:1`) contrast rules:
 
-- `--chat-inline-code-border: transparent` (borderless soft inline code pills)
-- Lifted `--chat-bold-foreground` for clear visual hierarchy when scanning replies
-- Softly tinted `--chat-inline-code`, `--chat-code-block`, `--chat-user-message`, and `--chat-selection`
-- Readable `--text-link` and `--chat-muted-foreground` verified across all surface layers
+- **Tier 1 · Bold & section anchors (`--chat-bold-foreground`)**: warm luminous gold accents on dark themes and deep navy-indigo on light themes so headings and key phrases jump out immediately
+- **Tier 2 · Calm body prose (`--foreground`)**: softly balanced foreground leaving clear luminance headroom for emphasis
+- **Tier 3 · Accent inline code (`--chat-inline-code` / `--chat-inline-code-foreground`)**: borderless (`--chat-inline-code-border: transparent`) softly tinted pills with contrasting cool cyan/sky (dark) or warm rust/terracotta (light) code text so model IDs, paths, and symbols separate cleanly from prose
+- **Tier 4 · Recessed metadata (`--chat-muted-foreground`)**: quiet secondary layer for reasoning rows, timestamps, and tool summaries, plus soft `--chat-code-block`, `--chat-user-message`, and `--chat-selection` surfaces
 
 ## Included Themes (36)
 
@@ -106,7 +106,7 @@ Orca theme plugins only control colors (not font size, line height, or spacing).
 1. **Match terminal interface**: **Off** (keeps prose in your system sans-serif font instead of your monospace terminal font and prevents terminal colors from overriding `--chat-*` tokens)
 2. **Text size**: **14px** or **15px** (or press `⌘=` in any chat pane)
 3. **Code text size**: **12px** (1–2px smaller than body text)
-4. **Contrast**: **120–135** (lifts body text above Orca's default 88% mix)
+4. **Contrast**: **100** (default — preserves the 88% body mix so bold anchors and accented inline code keep maximum visual separation from body prose)
 
 ## Development & Validation
 

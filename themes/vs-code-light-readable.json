@@ -6,17 +6,18 @@
     "--editor-surface": "#ffffff",
     "--accent": "#e8e8e8",
     "--border": "#d4d4d4",
-    "--foreground": "#000000",
-    "--chat-user-message": "#f0f4fa",
-    "--chat-bold-foreground": "#000000",
-    "--chat-muted-foreground": "#555555",
-    "--chat-inline-code": "#eff1f3",
-    "--chat-inline-code-foreground": "#111111",
+    "--foreground": "#3e434d",
+    "--chat-user-message": "#f0f2f6",
+    "--chat-bold-foreground": "#163566",
+    "--chat-muted-foreground": "#666d7a",
+    "--chat-inline-code": "#f6eee6",
+    "--chat-inline-code-foreground": "#9a3412",
     "--chat-inline-code-border": "transparent",
-    "--chat-code-block": "#f6f7f8",
+    "--chat-code-block": "#f4f6f8",
     "--chat-selection": "rgba(0, 95, 184, 0.18)",
     "--chat-selection-foreground": "#000000",
-    "--text-link": "#005fb8"
+    "--text-link": "#005fb8",
+    "--muted-foreground": "#666d7a"
   },
   "tokenColors": [
     {

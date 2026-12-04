@@ -4,8 +4,8 @@
   "execution": "data",
   "id": "readable-chat-theme",
   "name": "Readable Chat Themes",
-  "version": "1.1.0",
-  "description": "36 Orca app themes (generic Light/Dark plus Ayu, GitHub, VS Code, Catppuccin, Tokyo Night, One Dark Pro, Dracula, Nord, Gruvbox, Rosé Pine, Night Owl, Solarized, and Classic Monokai variants) tuned for comfortable Markdown reading in native chat: borderless inline code, lifted bold emphasis, and soft code block surfaces.",
+  "version": "1.2.0",
+  "description": "36 Orca app themes tuned for clear 4-tier Markdown reading hierarchy in native chat: calm body prose, high-contrast warm/navy bold anchors, color-accented borderless inline code pills, and recessed secondary metadata.",
   "author": {
     "name": "Linfee",
     "url": "https://github.com/Linfee"

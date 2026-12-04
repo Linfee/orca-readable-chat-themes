@@ -4,7 +4,7 @@
   "tokens": {
     "--background": "#272822",
     "--editor-surface": "#272822",
-    "--foreground": "#f1f1ea",
+    "--foreground": "#c8c8bc",
     "--card": "#22231e",
     "--card-foreground": "#f1f1ea",
     "--popover": "#2e2f28",
@@ -14,7 +14,7 @@
     "--secondary": "#34352d",
     "--secondary-foreground": "#f1f1ea",
     "--muted": "#303129",
-    "--muted-foreground": "#a6a392",
+    "--muted-foreground": "#9e9c8c",
     "--accent": "#3e3f35",
     "--accent-foreground": "#ffffff",
     "--border": "#3f4037",
@@ -26,16 +26,16 @@
     "--sidebar-accent-foreground": "#ffffff",
     "--sidebar-border": "#3b3c33",
     "--sidebar-ring": "#a6e22e",
-    "--chat-user-message": "#32332b",
-    "--chat-bold-foreground": "#ffffff",
-    "--chat-muted-foreground": "#b2af9e",
-    "--chat-inline-code": "#3a3b32",
-    "--chat-inline-code-foreground": "#f8f8f2",
+    "--chat-user-message": "#33342c",
+    "--chat-bold-foreground": "#f5e796",
+    "--chat-muted-foreground": "#999787",
+    "--chat-inline-code": "#36382e",
+    "--chat-inline-code-foreground": "#78dce8",
     "--chat-inline-code-border": "transparent",
     "--chat-code-block": "#20211c",
     "--chat-selection": "rgba(166, 226, 46, 0.24)",
     "--chat-selection-foreground": "#ffffff",
-    "--text-link": "#66d9ef"
+    "--text-link": "#a6e22e"
   },
   "tokenColors": [
     {
